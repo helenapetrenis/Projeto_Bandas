@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turma do Pagode</title>
+    <link rel="stylesheet" href="convite-agenda.css">
+</head>
+<body>
+        <section class="introducao" id="intro">
+        <div class="introducao">
+          <p class="etiqueta">Fale com a Turma do Pagode</p>
+          <h2>Convites para Agendas</h2>
+          <img src="https://www.sambando.com/wp-content/uploads/turma-pagode.jpg" alt="" width="300px">
+          <p>
+            Preencha os dados abaixo para receber mais informações sobre nossa
+            agenda! 🎤
+          </p>
+        
+        <section class="area-formulario">
+       <form action="http://localhost:3000/eventos" method="post" class="formulario">
+            <div class="campo">
+                <h3>Responsável pelo evento</h3>
+                <label for="nome">Nome:</label>
+                <input 
+                type="text" 
+                id="nome" 
+                name="nome" 
+                placeholder="Seu nome" 
+                required>
+            </div>
+
+            <div class="campo">
+                <label for="usuario">E-mail:</label>
+                <input 
+                type="text" 
+                id="email" 
+                name="email" 
+                placeholder="Ex: @nome" 
+                required>
+            </div>
+            
+            <div class="campo">
+                <label for="telefone">Telefone:</label>
+                <input 
+                type="text" 
+                id="telefone" 
+                name="telefone" 
+                placeholder="Ex: (00)0000-0000" 
+                required>
+            </div>
+
+            <div class ="campo-data">
+            <h3>Dados do Evento</h3>
+            <label for="data">Data:</label>
+            <input 
+            type="date" 
+            id ="data" 
+            name ="data">
+        </div>
+
+            <div class="campo">
+                <label for="nome_evento">Nome do evento:</label>
+                <input 
+                type="text" 
+                id="nome" 
+                name="nome" 
+                placeholder="Nome" 
+                required>
+        </div>
+            
+            <div class="campo">
+                <label for="horario">Horário do evento:</label>
+                <input
+                type="time"
+                id="horario"
+                name="horario"
+                required>
+        </div>
+
+            <div class="campo">
+                <label for="local">Local do evento:</label>
+                <input 
+                type="text" 
+                id="estado" 
+                name="local" 
+                placeholder="Digite o estado" 
+                required>
+
+               <label for="campo-cidade">Cidade:</label>
+               <input 
+               type="text" 
+               id="cidade" 
+               name="cidade" 
+               placeholder="Digite a cidade" 
+               required>
+
+              <label for="rua">Rua:</label>
+              <input 
+              type="text" 
+              id="rua" 
+              name="rua" 
+              placeholder="Digite a rua" 
+              required>
+
+              <label for="bairro">Bairro:</label>
+              <input 
+              type="text" 
+              id="bairro" 
+              name="bairro" 
+              placeholder="Digite o bairro" 
+              required>
+
+              <label for="cep">CEP:</label>
+              <input 
+              type="text" 
+              id="cep" 
+              name="cep" 
+              placeholder="Digite o CEP" 
+              required>
+        </div>
+
+            <div class="campo">
+                <label for="Estimativa Público">Estimativa Público:</label>
+                <input
+                type="text"
+                id="est_publico"
+                name="est_publico"
+                placeholder="Ex: 500 pessoas"
+                required>
+        </div>
+        
+            <div class="campo">
+                <label for="Duração do Evento">Duração do evento:</label>
+                <input
+                type="text"
+                id="duracao"
+                name="duracao"
+                placeholder="Ex: 4 horas"
+                required>
+        </div>
+      
+            <div class ="campo-ambiente">
+            <label fot = "">Ambiente do evento</label>
+            <select name="ambiente" id="ambiente" required>
+                 <option value="" disabled selected>Tipo de Ambiente:</option> 
+                <option value="Fechado">Fechado</option>
+                <option value="Ar livre">Ar Livre</option>
+            </select>
+        </div>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+    </section>
+    
+    </main>
+  </body>
+</html>

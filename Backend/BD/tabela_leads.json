@@ -1,0 +1,21 @@
+[
+  {
+    "id": "0b26d6ea-20dc-4bd8-bf6d-44b7aa73bdc8",
+    "nome": [
+      "helena",
+      "s"
+    ],
+    "email": "@helena",
+    "telefone": "i12u883u898948",
+    "data": "2026-12-17",
+    "horario_evento": "12:14",
+    "local_evento": "s",
+    "cidade_evento": "s",
+    "rua_evento": "s",
+    "bairro_evento": "s",
+    "cep_evento": "s",
+    "est_publico": "s",
+    "duracao_evento": "s",
+    "ambiente": "Fechado"
+  }
+]
