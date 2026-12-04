@@ -1,112 +1,173 @@
-/*Configurações Gerais */
+/*Configurações Gerais*/
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    background-color: #0b192c; 
-    color: #333;
-    display: flex;
-    justify-content: center;
-    padding: 30px 15px;
+  background-color: #0b192c;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cabecalho-principal {
+  width: 100%;
+  background-color: #06101e;
+  color: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 3px solid #0056b3;
+}
+
+.info-banda h1 {
+  font-size: 1.6rem;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.info-banda p {
+  font-size: 0.9rem;
+  color: #b0c4de;
+}
+
+.menu-navegacao {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-nav {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #0056b3;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold
+}
+
+.btn-nav:hover {
+  background-color: #003d82;
+  transform: translateY(-2px);
+}
+
+.container-principal {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px;
 }
 
 section.introducao {
-    background-color: #ffffff;
-    width: 100%;
-    max-width: 600px;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
 .etiqueta {
-    color: #0056b3;
-    font-size: 0.85rem;
-    font-weight: bold;
-    text-transform: uppercase;
-    text-align: center;
-    letter-spacing: 1px;
+  color: #0056b3;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
 }
 
 h2 {
-    color: #0056b3;
-    text-align: center;
-    margin: 5px 0 20px;
-    font-size: 1.8rem;
+  color: #0056b3;
+  text-align: center;
+  margin: 5px 0 20px;
+  font-size: 1.8rem;
 }
 
 .introducao img {
-    display: block;
-    margin: 0 auto 15px;
-    width: 100%;
-    max-width: 350px;
-    border-radius: 8px;
+  display: block;
+  margin: 0 auto 15px;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
 }
 
 .introducao p {
-    text-align: center;
-    color: #555;
-    margin-bottom: 25px;
-    line-height: 1.4;
+  text-align: center;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.4;
 }
 
 h3 {
-    color: #0056b3;
-    font-size: 1.15rem;
-    margin: 25px 0 10px;
-    padding-bottom: 5px;
-    border-bottom: 2px solid #e1e8ed;
+  color: #0056b3;
+  font-size: 1.15rem;
+  margin: 25px 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #e1e8ed;
 }
 
-.campo, 
-.campo-data, 
+.campo,
+.campo-data,
+.campo-horario,
 .campo-ambiente {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.linha-data-horario {
+  display: flex;
+  gap: 15px;
+}
+
+.linha-data-horario .campo-data,
+.linha-data-horario .campo-horario {
+  flex: 1;
 }
 
 label {
-    font-weight: bold;
-    font-size: 0.9rem;
-    margin-top: 10px;
-    margin-bottom: 5px;
-    color: #222;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #222;
 }
 
-input, 
+input,
 select {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
 }
 
-input:focus, 
+input:focus,
 select:focus {
-    outline: none;
-    border-color: #0056b3;
+  outline: none;
+  border-color: #0056b3;
 }
 
 .area-formulario button {
   width: 100%;
   padding: 12px;
-  margin-top: 8px;
+  margin-top: 15px;
   font-size: 18px;
   font-weight: bold;
   color: white;
   background-color: #62686a;
   border: none;
   border-radius: 6px;
+  cursor: pointer;
 }
 
 .area-formulario button:hover {
   background-color: #0056b3;
-  color: #17191b;
+  color: #ffffff;
 }
-

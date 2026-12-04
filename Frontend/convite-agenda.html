@@ -1,159 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turma do Pagode</title>
-    <link rel="stylesheet" href="convite-agenda.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turma do Pagode - Convites para Agendas</title>
+  <link rel="stylesheet" href="convite-agenda.css">
 </head>
 <body>
-        <section class="introducao" id="intro">
-        <div class="introducao">
-          <p class="etiqueta">Fale com a Turma do Pagode</p>
-          <h2>Convites para Agendas</h2>
-          <img src="https://www.sambando.com/wp-content/uploads/turma-pagode.jpg" alt="" width="300px">
-          <p>
-            Preencha os dados abaixo para receber mais informações sobre nossa
-            agenda! 🎤
-          </p>
-        
-        <section class="area-formulario">
-       <form action="http://localhost:3000/eventos" method="post" class="formulario">
-            <div class="campo">
-                <h3>Responsável pelo evento</h3>
-                <label for="nome">Nome:</label>
-                <input 
-                type="text" 
-                id="nome" 
-                name="nome" 
-                placeholder="Seu nome" 
-                required>
-            </div>
+  <header class="cabecalho-principal">
+    <div class="info-banda">
+      <h1>Turma do Pagode</h1>
+      <p>Mais de 25 anos levando o melhor do samba e pagode para todo o Brasil.</p>
+    </div>
 
-            <div class="campo">
-                <label for="usuario">E-mail:</label>
-                <input 
-                type="text" 
-                id="email" 
-                name="email" 
-                placeholder="Ex: @nome" 
-                required>
-            </div>
-            
-            <div class="campo">
-                <label for="telefone">Telefone:</label>
-                <input 
-                type="text" 
-                id="telefone" 
-                name="telefone" 
-                placeholder="Ex: (00)0000-0000" 
-                required>
-            </div>
+    <nav class="menu-navegacao">
+      <a href="#sobre" class="btn-nav">Sobre Nós</a>
+      <a href="#contato" class="btn-nav">Contato</a>
+      <a href="#mais" class="btn-nav">Mais</a>
+    </nav>
+  </header>
 
-            <div class ="campo-data">
-            <h3>Dados do Evento</h3>
-            <label for="data">Data:</label>
-            <input 
-            type="date" 
-            id ="data" 
-            name ="data">
-        </div>
-
-            <div class="campo">
-                <label for="nome_evento">Nome do evento:</label>
-                <input 
-                type="text" 
-                id="nome" 
-                name="nome" 
-                placeholder="Nome" 
-                required>
-        </div>
-            
-            <div class="campo">
-                <label for="horario">Horário do evento:</label>
-                <input
-                type="time"
-                id="horario"
-                name="horario"
-                required>
-        </div>
-
-            <div class="campo">
-                <label for="local">Local do evento:</label>
-                <input 
-                type="text" 
-                id="estado" 
-                name="local" 
-                placeholder="Digite o estado" 
-                required>
-
-               <label for="campo-cidade">Cidade:</label>
-               <input 
-               type="text" 
-               id="cidade" 
-               name="cidade" 
-               placeholder="Digite a cidade" 
-               required>
-
-              <label for="rua">Rua:</label>
-              <input 
-              type="text" 
-              id="rua" 
-              name="rua" 
-              placeholder="Digite a rua" 
-              required>
-
-              <label for="bairro">Bairro:</label>
-              <input 
-              type="text" 
-              id="bairro" 
-              name="bairro" 
-              placeholder="Digite o bairro" 
-              required>
-
-              <label for="cep">CEP:</label>
-              <input 
-              type="text" 
-              id="cep" 
-              name="cep" 
-              placeholder="Digite o CEP" 
-              required>
-        </div>
-
-            <div class="campo">
-                <label for="Estimativa Público">Estimativa Público:</label>
-                <input
-                type="text"
-                id="est_publico"
-                name="est_publico"
-                placeholder="Ex: 500 pessoas"
-                required>
-        </div>
-        
-            <div class="campo">
-                <label for="Duração do Evento">Duração do evento:</label>
-                <input
-                type="text"
-                id="duracao"
-                name="duracao"
-                placeholder="Ex: 4 horas"
-                required>
-        </div>
+  <main class="container-principal">
+    <section class="introducao" id="intro">
+      <p class="etiqueta">Fale com a Turma do Pagode</p>
+      <h2>Convites para Agendas</h2>
       
-            <div class ="campo-ambiente">
-            <label fot = "">Ambiente do evento</label>
+      <img src="https://www.sambando.com/wp-content/uploads/turma-pagode.jpg" alt="Integrantes do grupo Turma do Pagode">
+      
+      <p>
+        Preencha os dados abaixo para receber mais informações sobre nossa agenda! 🎤
+      </p>
+
+      <div class="area-formulario">
+        <form action="http://localhost:3000/eventos" method="post" class="formulario">
+          
+          <h3>Responsável pelo evento</h3>
+
+          <div class="campo">
+            <label for="nome">Nome:</label>
+            <input 
+            type="text" 
+            id="nome" 
+            name="nome" 
+            placeholder="Seu nome" 
+            required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail:</label>
+            <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="Ex: seuemail@exemplo.com" 
+            required>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone:</label>
+            <input 
+            type="tel" 
+            id="telefone" 
+            name="telefone" 
+            placeholder="Ex: (00) 00000-0000" 
+            required>
+          </div>
+
+          <h3>Dados do Evento</h3>
+
+          <div class="campo">
+            <label for="nome_evento">Nome do evento:</label>
+            <input 
+            type="text" 
+            id="nome_evento" 
+            name="nome_evento" 
+            placeholder="Nome do evento" 
+            required>
+          </div>
+
+          <div class="linha-data-horario">
+            <div class="campo-data">
+              <label for="data">Data:</label>
+              <input 
+              type="date" 
+              id="data" 
+              name="data" 
+              required>
+            </div>
+
+            <div class="campo-horario">
+              <label for="horario">Horário do evento:</label>
+              <input 
+              type="time" 
+              id="horario" 
+              name="horario" 
+              required>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="estado">Estado:</label>
+            <input 
+            type="text" 
+            id="estado" 
+            name="local" 
+            placeholder="Digite o estado" 
+            required>
+
+            <label for="cidade">Cidade:</label>
+            <input 
+            type="text" 
+            id="cidade" 
+            name="cidade" 
+            placeholder="Digite a cidade" 
+            required>
+
+            <label for="rua">Rua:</label>
+            <input 
+            type="text" 
+            id="rua" 
+            name="rua" 
+            placeholder="Digite a rua" 
+            required>
+
+            <label for="bairro">Bairro:</label>
+            <input 
+            type="text" 
+            id="bairro" 
+            name="bairro" 
+            placeholder="Digite o bairro" 
+            required>
+
+            <label for="cep">CEP:</label>
+            <input 
+            type="text" 
+            id="cep" name="cep" 
+            placeholder="Digite o CEP" 
+            required>
+          </div>
+
+          <div class="campo">
+            <label for="est_publico">Estimativa de Público:</label>
+            <input 
+            type="text"
+            id="est_publico" 
+            name="est_publico"
+            placeholder="Ex: 500 pessoas"
+            required>
+          </div>
+
+          <div class="campo">
+            <label for="duracao">Duração do evento:</label>
+            <input 
+            type="text" 
+            id="duracao" 
+            name="duracao" 
+            placeholder="Ex: 4 horas" 
+            required>
+          </div>
+
+          <div class="campo-ambiente">
+            <label for="ambiente">Ambiente do evento:</label>
             <select name="ambiente" id="ambiente" required>
-                 <option value="" disabled selected>Tipo de Ambiente:</option> 
-                <option value="Fechado">Fechado</option>
-                <option value="Ar livre">Ar Livre</option>
+              <option value="" disabled selected>Tipo de Ambiente:</option>
+              <option value="Fechado">Fechado</option>
+              <option value="Ar livre">Ar Livre</option>
             </select>
-        </div>
+          </div>
 
-        <button type="submit">Enviar</button>
+          <button type="submit">Enviar</button>
 
-    </form>
+        </form>
+      </div>
     </section>
-    
-    </main>
-  </body>
+  </main>
+
+</body>
 </html>
